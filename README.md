@@ -63,7 +63,7 @@ README.md
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/mysh.git
+git clone https://github.com/itsar-t/mysh.git
 cd mysh
 ```
 

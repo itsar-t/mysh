@@ -112,7 +112,7 @@ If you'd like to expand the shell, the architecture is already modular and ready
 
 ## Screenshot
 
-![Shell Screenshot](./src/docs/screenshot.png)
+![Shell Screenshot](docs/screenshot.png)
 
 ---
 

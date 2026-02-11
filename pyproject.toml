@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mysh"
+version = "0.1.0"
+description = "A small shell built with prompt_toolkit"
+authors = [
+    { name = "Ditt Namn", email = "dinmail@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "prompt_toolkit",
+     "colorama"
+]
+
+[project.scripts]
+mysh = "mysh.main:main"
